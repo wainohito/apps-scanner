@@ -85,6 +85,8 @@
 /* SCController.m:291 */
 "Grey" = "グレイ";
 
+"B&W" = "白黒";
+
 /* SCController.m:301 */
 "Resolution" = "解像度";
 

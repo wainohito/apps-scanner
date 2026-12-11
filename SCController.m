@@ -289,7 +289,7 @@ SCSubmenu (NSMenu *main, NSString *title)
   [kindControl setSegmentCount:3];
   [kindControl setLabel:NSLocalizedString(@"Colour", nil) forSegment:0];
   [kindControl setLabel:NSLocalizedString(@"Grey", nil) forSegment:1];
-  [kindControl setLabel:@"B&W" forSegment:2];
+  [kindControl setLabel:NSLocalizedString(@"B&W", nil) forSegment:2];
   for (i = 0; i < 3; i++)
     [kindControl setWidth:SCControlWidth / 3 forSegment:i];
   [kindControl setSelectedSegment:MAX (0, MIN (2, [d integerForKey:@"SCKind"]))];
